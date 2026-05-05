@@ -199,99 +199,6 @@ const pronounSentences = [
   { de: 'Unser Hund heißt Max.', id: 'Anjing kami bernama Max.' },
   { de: 'Ich glaube dir.', id: 'Aku percaya padamu.' },
   { de: 'Siehst du mich?', id: 'Apakah kamu melihatku?' },
-  { de: 'der Vogel', id: 'Burung', t: 'animals', a: 'der', d: 1, ex: 'Ein Vogel fliegt. — Seekor burung terbang.' },
-  { de: 'das Pferd', id: 'Kuda', t: 'animals', a: 'das', d: 1, ex: 'Ich reite auf einem Pferd. — Saya menunggangi kuda.' },
-  { de: 'tanzen', id: 'Menari', t: 'verbs', d: 1, ex: 'Ich tanze gern. — Saya suka menari.' },
-  { de: 'singen', id: 'Bernyanyi', t: 'verbs', d: 1, ex: 'Der Vogel singt. — Burung itu bernyanyi.' },
-  { de: 'laufen', id: 'Berlari', t: 'verbs', d: 1, ex: 'Ich laufe schnell. — Saya berlari cepat.' },
-  { de: 'springen', id: 'Melompat', t: 'verbs', d: 1, ex: 'Das Kind springt. — Anak itu melompat.' },
-  { de: 'schwimmen', id: 'Berenang', t: 'verbs', d: 2, ex: 'Ich schwimme im Meer. — Saya berenang di laut.' },
-  { de: 'fahren', id: 'Mengendarai', t: 'verbs', d: 1, ex: 'Ich fahre Auto. — Saya mengendarai mobil.' },
-  { de: 'fliegen', id: 'Terbang', t: 'verbs', d: 1, ex: 'Der Adler fliegt. — Elang itu terbang.' },
-  { de: 'weinen', id: 'Menangis', t: 'verbs', d: 1, ex: 'Das Baby weint. — Bayi itu menangis.' },
-  { de: 'lachen', id: 'Tertawa', t: 'verbs', d: 1, ex: 'Er lacht viel. — Dia banyak tertawa.' },
-  { de: 'zeichnen', id: 'Menggambar', t: 'verbs', d: 2, ex: 'Ich zeichne ein Bild. — Saya menggambar gambar.' },
-  { de: 'malen', id: 'Melukis', t: 'verbs', d: 1, ex: 'Sie malt ein Gemälde. — Dia melukis lukisan.' },
-  { de: 'kochen', id: 'Memasak', t: 'verbs', d: 1, ex: 'Mutter kocht Essen. — Ibu memasak makanan.' },
-  { de: 'backen', id: 'Memanggang', t: 'verbs', d: 1, ex: 'Ich backe Brot. — Saya memanggang roti.' },
-  { de: 'waschen', id: 'Mencuci', t: 'verbs', d: 1, ex: 'Ich wasche meine Hände. — Saya mencuci tangan saya.' },
-  { de: 'putzen', id: 'Membersihkan', t: 'verbs', d: 1, ex: 'Ich putze das Haus. — Saya membersihkan rumah.' },
-  { de: 'kaufen', id: 'Membeli', t: 'verbs', d: 1, ex: 'Ich kaufe Äpfel. — Saya membeli apel.' },
-  { de: 'verkaufen', id: 'Menjual', t: 'verbs', d: 2, ex: 'Wir verkaufen Gemüse. — Kami menjual sayuran.' },
-  { de: 'geben', id: 'Memberikan', t: 'verbs', d: 1, ex: 'Ich gebe dir ein Geschenk. — Saya memberikan hadiah kepada kamu.' },
-  { de: 'nehmen', id: 'Mengambil', t: 'verbs', d: 1, ex: 'Ich nehme einen Apfel. — Saya mengambil apel.' },
-  { de: 'süß', id: 'Manis', t: 'adjectives', d: 1, ex: 'Der Zucker ist süß. — Gula itu manis.' },
-  { de: 'bitter', id: 'Pahit', t: 'adjectives', d: 1, ex: 'Der Kaffee ist bitter. — Kopinya pahit.' },
-  { de: 'sauer', id: 'Asam', t: 'adjectives', d: 1, ex: 'Die Zitrone ist sauer. — Lemonnya asam.' },
-  { de: 'salzig', id: 'Asin', t: 'adjectives', d: 1, ex: 'Das Meer ist salzig. — Lautnya asin.' },
-  { de: 'trocken', id: 'Kering', t: 'adjectives', d: 1, ex: 'Die Luft ist trocken. — Udaranya kering.' },
-  { de: 'nass', id: 'Basah', t: 'adjectives', d: 1, ex: 'Das Wasser ist nass. — Airnya basah.' },
-  { de: 'hart', id: 'Keras', t: 'adjectives', d: 1, ex: 'Der Stein ist hart. — Batuanya keras.' },
-  { de: 'weich', id: 'Lembut', t: 'adjectives', d: 1, ex: 'Das Kissen ist weich. — Bantalnya lembut.' },
-  { de: 'rau', id: 'Kasar', t: 'adjectives', d: 1, ex: 'Das Papier ist rau. — Kertasnya kasar.' },
-  { de: 'glatt', id: 'Halus', t: 'adjectives', d: 1, ex: 'Die Haut ist glatt. — Kulitnya halus.' },
-  { de: 'dünn', id: 'Tipis/Kurus', t: 'adjectives', d: 1, ex: 'Die Wand ist dünn. — Dindingnya tipis.' },
-  { de: 'dick', id: 'Tebal/Gemuk', t: 'adjectives', d: 1, ex: 'Das Buch ist dick. — Bukunya tebal.' },
-  { de: 'elf', id: 'Sebelas', t: 'numbers', d: 1, ex: 'Elf Uhr. — Jam sebelas.' },
-  { de: 'zwölf', id: 'Dua belas', t: 'numbers', d: 1, ex: 'Zwölf Monate. — Dua belas bulan.' },
-  { de: 'dreizehn', id: 'Tiga belas', t: 'numbers', d: 2, ex: 'Dreizehn Jahre. — Tiga belas tahun.' },
-  { de: 'vierzehn', id: 'Empat belas', t: 'numbers', d: 2, ex: 'Vierzehn Tage. — Empat belas hari.' },
-  { de: 'fünfzehn', id: 'Lima belas', t: 'numbers', d: 2, ex: 'Fünfzehn Minuten. — Lima belas menit.' },
-  { de: 'sechzehn', id: 'Enam belas', t: 'numbers', d: 2, ex: 'Sechzehn Jahre. — Enam belas tahun.' },
-  { de: 'siebzehn', id: 'Tujuh belas', t: 'numbers', d: 2, ex: 'Siebzehn Stunden. — Tujuh belas jam.' },
-  { de: 'achtzehn', id: 'Delapan belas', t: 'numbers', d: 2, ex: 'Achtzehn Sekunden. — Delapan belas detik.' },
-  { de: 'neunzehn', id: 'Sembilan belas', t: 'numbers', d: 2, ex: 'Neunzehn Euro. — Sembilan belas Euro.' },
-  { de: 'vierzig', id: 'Empat puluh', t: 'numbers', d: 1, ex: 'Vierzig Grad. — Empat puluh derajat.' },
-  { de: 'fünfzig', id: 'Lima puluh', t: 'numbers', d: 1, ex: 'Fünfzig Jahre. — Lima puluh tahun.' },
-  { de: 'der Kopf', id: 'Kepala', t: 'body', a: 'der', d: 1, ex: 'Mein Kopf tut weh. — Kepalaku sakit.' },
-  { de: 'die Augen', id: 'Mata', t: 'body', a: 'die', d: 1, ex: 'Meine Augen sind blau. — Mataku biru.' },
-  { de: 'die Nase', id: 'Hidung', t: 'body', a: 'die', d: 1, ex: 'Die Nase ist groß. — Hidungnya besar.' },
-  { de: 'das Ohr', id: 'Telinga', t: 'body', a: 'das', d: 1, ex: 'Das Ohr hört. — Telinganya mendengar.' },
-  { de: 'der Mund', id: 'Mulut', t: 'body', a: 'der', d: 1, ex: 'Der Mund ist rot. — Mulutnya merah.' },
-  { de: 'die Zunge', id: 'Lidah', t: 'body', a: 'die', d: 1, ex: 'Die Zunge schmeckt. — Lidah merasakan.' },
-  { de: 'die Zähne', id: 'Gigi', t: 'body', a: 'die', d: 1, ex: 'Die Zähne sind weiß. — Giginya putih.' },
-  { de: 'der Hals', id: 'Leher', t: 'body', a: 'der', d: 1, ex: 'Der Hals tut weh. — Lehernya sakit.' },
-  { de: 'die Schulter', id: 'Bahu', t: 'body', a: 'die', d: 1, ex: 'Meine Schulter tut weh. — Bahuku sakit.' },
-  { de: 'der Arm', id: 'Lengan', t: 'body', a: 'der', d: 1, ex: 'Der Arm ist stark. — Lengannya kuat.' },
-  { de: 'der Ellenbogen', id: 'Siku', t: 'body', a: 'der', d: 2, ex: 'Der Ellenbogen tut weh. — Sikunya sakit.' },
-  { de: 'die Hand', id: 'Tangan', t: 'body', a: 'die', d: 1, ex: 'Die Hand ist sauber. — Tangannya bersih.' },
-  { de: 'der Montag', id: 'Senin', t: 'time', a: 'der', d: 1, ex: 'Montag ist der erste Tag. — Senin adalah hari pertama.' },
-  { de: 'der Dienstag', id: 'Selasa', t: 'time', a: 'der', d: 1, ex: 'Am Dienstag arbeite ich. — Hari Selasa saya bekerja.' },
-  { de: 'der Mittwoch', id: 'Rabu', t: 'time', a: 'der', d: 1, ex: 'Mittwoch ist Mitte der Woche. — Rabu adalah tengah minggu.' },
-  { de: 'der Donnerstag', id: 'Kamis', t: 'time', a: 'der', d: 2, ex: 'Am Donnerstag gehe ich aus. — Hari Kamis saya keluar.' },
-  { de: 'der Freitag', id: 'Jumat', t: 'time', a: 'der', d: 1, ex: 'Freitag ist fast Wochenende. — Jumat hampir akhir pekan.' },
-  { de: 'der Samstag', id: 'Sabtu', t: 'time', a: 'der', d: 1, ex: 'Am Samstag schlafe ich lange. — Hari Sabtu saya tidur lama.' },
-  { de: 'der Sonntag', id: 'Minggu', t: 'time', a: 'der', d: 1, ex: 'Am Sonntag besuche ich Familie. — Hari Minggu saya mengunjungi keluarga.' },
-  { de: 'der Park', id: 'Taman', t: 'places', a: 'der', d: 1, ex: 'Ich gehe in den Park. — Saya pergi ke taman.' },
-  { de: 'die Kirche', id: 'Gereja', t: 'places', a: 'die', d: 1, ex: 'Die Kirche ist alt. — Gerejanya tua.' },
-  { de: 'das Krankenhaus', id: 'Rumah Sakit', t: 'places', a: 'das', d: 2, ex: 'Ich arbeite im Krankenhaus. — Saya bekerja di rumah sakit.' },
-  { de: 'das Geschäft', id: 'Toko', t: 'places', a: 'das', d: 1, ex: 'Ich kaufe im Geschäft ein. — Saya berbelanja di toko.' },
-  { de: 'das Restaurant', id: 'Restoran', t: 'places', a: 'das', d: 2, ex: 'Wir essen im Restaurant. — Kami makan di restoran.' },
-  { de: 'das Kino', id: 'Bioskop', t: 'places', a: 'das', d: 1, ex: 'Gehen wir ins Kino? — Kita pergi ke bioskop?' },
-  { de: 'die Bibliothek', id: 'Perpustakaan', t: 'places', a: 'die', d: 2, ex: 'Ich lese in der Bibliothek. — Saya membaca di perpustakaan.' },
-  { de: 'der Bahnhof', id: 'Stasiun', t: 'places', a: 'der', d: 1, ex: 'Der Bahnhof ist groß. — Stasiunnya besar.' },
-  { de: 'der Flughafen', id: 'Bandara', t: 'places', a: 'der', d: 2, ex: 'Der Flughafen ist weit weg. — Bandaranya jauh.' },
-  { de: 'das Hotel', id: 'Hotel', t: 'places', a: 'das', d: 1, ex: 'Das Hotel ist komfortabel. — Hotelnya nyaman.' },
-  { de: 'die Sonne', id: 'Matahari', t: 'weather', a: 'die', d: 1, ex: 'Die Sonne scheint. — Matahari bersinar.' },
-  { de: 'der Mond', id: 'Bulan', t: 'weather', a: 'der', d: 1, ex: 'Der Mond ist hell. — Bulan itu terang.' },
-  { de: 'der Stern', id: 'Bintang', t: 'weather', a: 'der', d: 1, ex: 'Der Stern scheint. — Bintang itu bersinar.' },
-  { de: 'die Wolke', id: 'Awan', t: 'weather', a: 'die', d: 1, ex: 'Die Wolke ist weiß. — Awan itu putih.' },
-  { de: 'der Regen', id: 'Hujan', t: 'weather', a: 'der', d: 1, ex: 'Es gibt Regen. — Ada hujan.' },
-  { de: 'der Schnee', id: 'Salju', t: 'weather', a: 'der', d: 1, ex: 'Der Schnee ist kalt. — Salju itu dingin.' },
-  { de: 'der Wind', id: 'Angin', t: 'weather', a: 'der', d: 1, ex: 'Der Wind bläst. — Angin bertiup.' },
-  { de: 'das Hemd', id: 'Kemeja', t: 'daily', a: 'das', d: 1, ex: 'Das Hemd ist sauber. — Kemejanya bersih.' },
-  { de: 'die Hose', id: 'Celana', t: 'daily', a: 'die', d: 1, ex: 'Die Hose ist blau. — Celananya biru.' },
-  { de: 'das Kleid', id: 'Gaun/Dress', t: 'daily', a: 'das', d: 1, ex: 'Das Kleid ist schön. — Gaunnya indah.' },
-  { de: 'der Mantel', id: 'Mantel', t: 'daily', a: 'der', d: 1, ex: 'Der Mantel ist warm. — Mantelnya hangat.' },
-  { de: 'der Schal', id: 'Syal', t: 'daily', a: 'der', d: 1, ex: 'Der Schal ist rot. — Syalnya merah.' },
-  { de: 'die Jacke', id: 'Jaket', t: 'daily', a: 'die', d: 1, ex: 'Die Jacke ist neu. — Jaketnya baru.' },
-  { de: 'der Salat', id: 'Salad', t: 'food', a: 'der', d: 1, ex: 'Der Salat ist frisch. — Saladnya segar.' },
-  { de: 'die Pasta', id: 'Pasta', t: 'food', a: 'die', d: 1, ex: 'Die Pasta ist lecker. — Pastanya enak.' },
-  { de: 'die Pizza', id: 'Pizza', t: 'food', a: 'die', d: 1, ex: 'Die Pizza ist heiß. — Pizzanya panas.' },
-  { de: 'der Käse', id: 'Keju', t: 'food', a: 'der', d: 1, ex: 'Der Käse ist gelb. — Kejunya kuning.' },
-  { de: 'das Fleisch', id: 'Daging', t: 'food', a: 'das', d: 1, ex: 'Das Fleisch ist zart. — Dagingnya lembut.' },
-  { de: 'traurig', id: 'Sedih', t: 'love', d: 1, ex: 'Ich bin traurig. — Saya sedih.' },
-  { de: 'froh', id: 'Gembira', t: 'love', d: 1, ex: 'Ich bin froh. — Saya gembira.' },
 ];
 
 // ── STATE ─────────────────────────────────────────────────────────────────────
@@ -299,7 +206,6 @@ let filtered = [...vocab], cur = 0, flipped = false;
 let quizMode = 'de-id', quizVocab = [], qi = 0, qAnswered = false;
 let qscore = 0, qstreak = 0, qtotal = 0, xp = 0;
 let known = new Set();
-let quizAnswered = new Set();
 let speakTimer = null;
 let drillIndex = 0, drillAnswered = false, drillCorrect = 0, drillTotal = 0;
 let pronounMode = 'table';
@@ -428,15 +334,10 @@ function setMode(m, btn) {
 }
 
 function initQuiz() { 
-  quizVocab = shuffle(vocab.filter(v => !known.has(v.de) && !quizAnswered.has(v.de))); 
+  quizVocab = shuffle(vocab.filter(v => !known.has(v.de))); 
   if (quizVocab.length === 0) { 
-    quizVocab = shuffle(vocab.filter(v => !known.has(v.de)));
-    quizAnswered.clear();
-    if (quizVocab.length === 0) {
-      quizVocab = shuffle(vocab);
-      quizAnswered.clear();
-    }
-    showToast('Soal dijawab semua! Mengulang dari awal. 🔄'); 
+    quizVocab = shuffle(vocab); 
+    showToast('Semua kosakata sudah diketahui! Mengulang dari awal. 🔄'); 
   } 
   qi = 0; 
   renderQ(); 
@@ -444,14 +345,7 @@ function initQuiz() {
 
 function renderQ() {
   qAnswered = false;
-  let v = quizVocab[qi % quizVocab.length];
-  
-  // Skip answered questions
-  while (quizAnswered.has(v.de) && quizVocab.length > 0) {
-    qi++;
-    v = quizVocab[qi % quizVocab.length];
-  }
-  
+  const v = quizVocab[qi % quizVocab.length];
   const isListen = quizMode === 'listen';
   const isIdDe   = quizMode === 'id-de';
 
@@ -494,7 +388,6 @@ function checkQ(btn, chosen, correct, deWord) {
     if (b.textContent === correct) b.classList.add('correct');
   });
   qtotal++;
-  quizAnswered.add(deWord);
   const fb = document.getElementById('qfb');
   if (chosen === correct) {
     btn.classList.add('correct');
